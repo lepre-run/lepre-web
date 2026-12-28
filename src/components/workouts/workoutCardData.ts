@@ -2,8 +2,7 @@ import type { DistanceMeters, DurationSeconds, Instant } from "../../domain/iden
 import type { Workout, WorkoutCategory } from "../../domain/workout";
 
 export type Measurement<Value> =
-  | Readonly<{ kind: "recorded"; value: Value }>
-  | Readonly<{ kind: "unavailable" }>;
+  Readonly<{ kind: "recorded"; value: Value }> | Readonly<{ kind: "unavailable" }>;
 
 export type NonEmptyReadonlyArray<Value> = readonly [Value, ...Value[]];
 

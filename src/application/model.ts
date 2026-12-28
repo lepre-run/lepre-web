@@ -10,8 +10,7 @@ export type SynchronizationState =
   | Readonly<{ kind: "incremental"; checkpoint: SynchronizationCheckpoint }>;
 
 export type SynchronizationContinuationRequest =
-  | Readonly<{ kind: "first" }>
-  | Readonly<{ kind: "next"; token: ContinuationToken }>;
+  Readonly<{ kind: "first" }> | Readonly<{ kind: "next"; token: ContinuationToken }>;
 
 type SynchronizationContinuation =
   | Readonly<{ kind: "more"; token: ContinuationToken }>
@@ -24,5 +23,4 @@ export type SynchronizationBatch = Readonly<{
 }>;
 
 export type RemoteSession =
-  | Readonly<{ kind: "connected"; user: User }>
-  | Readonly<{ kind: "disconnected" }>;
+  Readonly<{ kind: "connected"; user: User }> | Readonly<{ kind: "disconnected" }>;

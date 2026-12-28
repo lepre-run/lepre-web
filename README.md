@@ -38,6 +38,7 @@ checkpoint, shows a paused state and resumes automatically after the API's retry
 interval.
 
 Code follows the Clean Architecture dependency rule:
+
 - `src/domain` contains immutable entities and value objects.
 - `src/application` contains use cases and outbound ports.
 - `src/infrastructure` contains HTTP and IndexedDB adapters.

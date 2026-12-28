@@ -2,8 +2,7 @@ export const ACTUAL_WORKOUT_STRUCTURE_SCHEMA_VERSION = 1 as const;
 export const WORKOUT_CLASSIFIER_VERSION = 4 as const;
 
 export type StageMeasure =
-  | Readonly<{ kind: "distance"; meters: number }>
-  | Readonly<{ kind: "duration"; seconds: number }>;
+  Readonly<{ kind: "distance"; meters: number }> | Readonly<{ kind: "duration"; seconds: number }>;
 
 export type LapRoles = Readonly<{
   warmup: ReadonlyArray<number>;
