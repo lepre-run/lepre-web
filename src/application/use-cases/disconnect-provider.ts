@@ -1,8 +1,7 @@
 import type { BackendGateway, LocalStore } from "../ports";
 
 type DisconnectProviderResult =
-  | Readonly<{ kind: "disconnected" }>
-  | Readonly<{ kind: "provider-unavailable" }>;
+  Readonly<{ kind: "disconnected" }> | Readonly<{ kind: "provider-unavailable" }>;
 
 export type DisconnectProvider = () => Promise<DisconnectProviderResult>;
 

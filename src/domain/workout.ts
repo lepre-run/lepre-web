@@ -35,8 +35,7 @@ export type Workout = Readonly<{
 }>;
 
 export type CreateWorkoutResult =
-  | Readonly<{ kind: "created"; workout: Workout }>
-  | Readonly<{ kind: "invalid-workout" }>;
+  Readonly<{ kind: "created"; workout: Workout }> | Readonly<{ kind: "invalid-workout" }>;
 
 export type WorkoutInput = {
   id: string;

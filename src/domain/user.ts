@@ -9,8 +9,7 @@ export type User = Readonly<{
 }>;
 
 export type CreateUserResult =
-  | Readonly<{ kind: "created"; user: User }>
-  | Readonly<{ kind: "invalid-user" }>;
+  Readonly<{ kind: "created"; user: User }> | Readonly<{ kind: "invalid-user" }>;
 
 export function createUser(input: {
   id: string;
